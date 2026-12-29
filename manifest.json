@@ -1,1 +1,7 @@
-{"short_name":"kishoresatish","icons":[{"src":"/assets/img/portfolio.png","type":"image/png","sizes":"1920x1080"},{"src":"/assets/img/Copy%20of%20413.jpg","type":"image/jpeg","sizes":"413x413"}],"start_url":"index.html","display":"fullscreen"}
+{
+  "name": "Satish Saini",
+  "short_name": "Satish Saini",
+  "icons": [{ "src": "/assets/img/favicon.svg", "type": "image/svg+xml", "sizes": "any" }],
+  "start_url": "/",
+  "display": "browser"
+}
